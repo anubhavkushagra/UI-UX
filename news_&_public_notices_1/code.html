@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>News &amp; Public Notices - Karnataka Revenue Department</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- TopNavBar Component -->
+            <header
+                class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-4 sm:px-6 md:px-10 py-3 bg-white dark:bg-slate-900 sticky top-0 z-50">
+                <div class="flex items-center gap-4 text-slate-900 dark:text-white">
+                    <div class="h-10 w-10">
+                        <img class="h-full w-full object-contain" src="../assets/images/logo.png"
+                            alt="Karnataka Revenue Department Logo" />
+                    </div>
+                    <h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">
+                        Karnataka Revenue Department</h2>
+                </div>
+                <div class="hidden md:flex flex-1 justify-end gap-8">
+                    <div class="flex items-center gap-9">
+                        <a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                            href="../homepage/code.html">Home</a>
+                        <a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                            href="../services_page/code.html">Services</a>
+                        <a class="text-primary dark:text-primary text-sm font-bold leading-normal" href="#">News &amp;
+                            Public Notices</a>
+                        <a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                            href="../about_us_page/code.html">About Us</a>
+                        <a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                            href="../contact_us_page/code.html">Contact</a>
+                    </div>
+                    <button
+                        class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                        <span class="truncate">ಕನ್ನಡ / English</span>
+                    </button>
+                </div>
+                <button class="md:hidden text-slate-800 dark:text-slate-200">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </header>
+            <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+                <!-- PageHeading Component -->
+                <div class="flex flex-wrap justify-between gap-3 pb-8">
+                    <p
+                        class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">
+                        News &amp; Public Notices</p>
+                </div>
+                <div class="flex flex-col lg:flex-row gap-8 lg:gap-12">
+                    <!-- Filtering Sidebar -->
+                    <aside class="w-full lg:w-1/4 lg:max-w-xs shrink-0">
+                        <div class="sticky top-28 space-y-8">
+                            <!-- HeadlineText & SearchBar Components -->
+                            <div>
+                                <h2
+                                    class="text-slate-900 dark:text-white tracking-light text-[22px] font-bold leading-tight px-0 pb-3 text-left">
+                                    Search Notices</h2>
+                                <label class="flex flex-col min-w-40 h-12 w-full">
+                                    <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                                        <div
+                                            class="text-slate-500 dark:text-slate-400 flex bg-white dark:bg-slate-800 items-center justify-center pl-4 rounded-l-lg border border-slate-200 dark:border-slate-700 border-r-0">
+                                            <span class="material-symbols-outlined">search</span>
+                                        </div>
+                                        <input id="searchInput"
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-4 text-base font-normal leading-normal"
+                                            placeholder="Search by keyword..." value="" />
+                                    </div>
+                                </label>
+                            </div>
+                            <!-- TitleText & Category Filters -->
+                            <div>
+                                <h1
+                                    class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-0 pb-4 text-left">
+                                    Filter by Category</h1>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 cursor-pointer">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded text-primary bg-slate-200 dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:ring-primary/50"
+                                            type="checkbox" name="category" value="Press Release" />
+                                        <span class="text-slate-700 dark:text-slate-300">Press Releases</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 cursor-pointer">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded text-primary bg-slate-200 dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:ring-primary/50"
+                                            type="checkbox" name="category" value="Public Notice" />
+                                        <span class="text-slate-700 dark:text-slate-300">Public Notices</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 cursor-pointer">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded text-primary bg-slate-200 dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:ring-primary/50"
+                                            type="checkbox" name="category" value="Government Order" />
+                                        <span class="text-slate-700 dark:text-slate-300">Government Orders</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 cursor-pointer">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded text-primary bg-slate-200 dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:ring-primary/50"
+                                            type="checkbox" name="category" value="Circular" />
+                                        <span class="text-slate-700 dark:text-slate-300">Circulars</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 cursor-pointer">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded text-primary bg-slate-200 dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:ring-primary/50"
+                                            type="checkbox" name="category" value="Recruitment" />
+                                        <span class="text-slate-700 dark:text-slate-300">Recruitment News</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 cursor-pointer">
+                                        <input
+                                            class="form-checkbox h-5 w-5 rounded text-primary bg-slate-200 dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:ring-primary/50"
+                                            type="checkbox" name="category" value="Tender" />
+                                        <span class="text-slate-700 dark:text-slate-300">Tenders</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <!-- Date Range Filter -->
+                            <div>
+                                <h1
+                                    class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-0 pb-4 text-left">
+                                    Filter by Date</h1>
+                                <div class="space-y-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1"
+                                            for="startDate">Start Date</label>
+                                        <input
+                                            class="form-input w-full rounded-lg border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary/50 focus:border-primary"
+                                            id="startDate" type="date" />
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1"
+                                            for="endDate">End Date</label>
+                                        <input
+                                            class="form-input w-full rounded-lg border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary/50 focus:border-primary"
+                                            id="endDate" type="date" />
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Filter Buttons -->
+                            <div class="flex flex-col gap-3 pt-4">
+                                <button id="applyFiltersBtn"
+                                    class="w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                                    <span class="truncate">Apply Filters</span>
+                                </button>
+                                <button id="resetFiltersBtn"
+                                    class="w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-slate-300 dark:hover:bg-slate-600 transition-colors">
+                                    <span class="truncate">Reset</span>
+                                </button>
+                            </div>
+                        </div>
+                    </aside>
+                    <!-- Article Grid -->
+                    <div class="w-full lg:w-3/4">
+                        <div id="newsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-6 min-h-[400px]">
+                            <!-- News Cards will be rendered here dynamically -->
+                        </div>
+
+                        <!-- Loading State (hidden by default) -->
+                        <div id="loadingState" class="hidden flex-col items-center justify-center py-20">
+                            <div
+                                class="w-10 h-10 border-4 border-primary border-t-transparent rounded-full animate-spin">
+                            </div>
+                            <p class="mt-4 text-slate-500">Fetching latest news...</p>
+                        </div>
+
+                        <!-- Pagination Controls -->
+                        <div id="paginationContainer" class="flex items-center justify-center pt-12">
+                            <!-- Pagination will be rendered here -->
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Dynamic News Logic -->
+    <script>
+        // Mock News Data
+        const mockNewsData = [
+            {
+                id: 1,
+                title: "New Guidelines for Land Record Verification",
+                description: "The department has issued revised guidelines for the verification of land records to streamline the process and reduce processing time for citizens.",
+                date: "2023-10-24",
+                category: "Public Notice",
+                categoryColor: "amber",
+                link: "#"
+            },
+            {
+                id: 2,
+                title: "Recruitment Notification for Village Accountants",
+                description: "Applications are invited for the post of Village Accountants across various districts. Find detailed notification and application link here.",
+                date: "2023-10-18",
+                category: "Recruitment",
+                categoryColor: "green",
+                link: "#"
+            },
+            {
+                id: 3,
+                title: "Launch of New Digital Service Portal",
+                description: "The Hon'ble Revenue Minister launched a new integrated portal for all revenue services, aiming for a transparent and efficient service delivery.",
+                date: "2023-10-15",
+                category: "Press Release",
+                categoryColor: "sky",
+                link: "#"
+            },
+            {
+                id: 4,
+                title: "Circular on Property Tax Assessment for FY 2023-24",
+                description: "This circular details the updated methodology and rates for property tax assessment for the current financial year. All citizens are requested to take note.",
+                date: "2023-10-12",
+                category: "Circular",
+                categoryColor: "red",
+                link: "#",
+                hasPdf: true
+            },
+            {
+                id: 5,
+                title: "Public Hearing for Proposed Land Use Change",
+                description: "A public hearing is scheduled to discuss the proposed changes in land use for the industrial corridor project in Tumakuru district.",
+                date: "2023-10-05",
+                category: "Public Notice",
+                categoryColor: "amber",
+                link: "#"
+            },
+            {
+                id: 6,
+                title: "Tender for Digitization of Archival Land Records",
+                description: "The department invites tenders from eligible firms for the comprehensive digitization of historical land records dating back to 1950.",
+                date: "2023-10-02",
+                category: "Tender",
+                categoryColor: "purple",
+                link: "#",
+                hasPdf: true
+            },
+            {
+                id: 7,
+                title: "Government Order on Drought Relief",
+                description: "Official order regarding the release of funds for drought relief measures in affected sub-divisions.",
+                date: "2023-09-28",
+                category: "Government Order",
+                categoryColor: "blue",
+                link: "#"
+            },
+            {
+                id: 8,
+                title: "Senior Citizen Pension Scheme Update",
+                description: "Updates to the eligibility criteria for the old age pension scheme effective from next month.",
+                date: "2023-09-25",
+                category: "Public Notice",
+                categoryColor: "amber",
+                link: "#"
+            }
+        ];
+
+        let allNews = [];
+        let filteredNews = [];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchNews();
+
+            document.getElementById('applyFiltersBtn').addEventListener('click', applyFilters);
+            document.getElementById('resetFiltersBtn').addEventListener('click', resetFilters);
+        });
+
+        function fetchNews() {
+            const container = document.getElementById('newsContainer');
+            const loading = document.getElementById('loadingState');
+
+            container.innerHTML = '';
+            container.classList.add('hidden');
+            loading.classList.remove('hidden');
+            loading.classList.add('flex');
+
+            // Simulate API delay
+            setTimeout(() => {
+                allNews = [...mockNewsData];
+                filteredNews = [...allNews];
+
+                loading.classList.add('hidden');
+                loading.classList.remove('flex');
+                container.classList.remove('hidden');
+
+                renderNews(filteredNews);
+            }, 800);
+        }
+
+        function renderNews(newsItems) {
+            const container = document.getElementById('newsContainer');
+            container.innerHTML = '';
+
+            if (newsItems.length === 0) {
+                container.innerHTML = `<div class="col-span-1 md:col-span-2 text-center text-slate-500 py-10">No records found matching your criteria.</div>`;
+                return;
+            }
+
+            newsItems.forEach(item => {
+                const card = document.createElement('div');
+                card.className = "flex flex-col bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 space-y-4 transition-shadow hover:shadow-lg dark:hover:shadow-slate-800/50";
+
+                // Color mapping for Tailwind classes (simplified)
+                const colorMap = {
+                    "Public Notice": "text-amber-600 dark:text-amber-400 bg-amber-100 dark:bg-amber-900/50",
+                    "Recruitment": "text-green-600 dark:text-green-400 bg-green-100 dark:bg-green-900/50",
+                    "Press Release": "text-sky-600 dark:text-sky-400 bg-sky-100 dark:bg-sky-900/50",
+                    "Circular": "text-red-600 dark:text-red-400 bg-red-100 dark:bg-red-900/50",
+                    "Tender": "text-purple-600 dark:text-purple-400 bg-purple-100 dark:bg-purple-900/50",
+                    "Government Order": "text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-blue-900/50"
+                };
+
+                const badgeClass = colorMap[item.category] || "text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800";
+
+                let pdfHtml = '';
+                if (item.hasPdf) {
+                    pdfHtml = `
+                    <a class="inline-flex items-center gap-1.5 text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm" href="#">
+                        <span class="material-symbols-outlined text-lg">download</span>
+                        <span>Document</span>
+                    </a>`;
+                }
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between text-sm">
+                        <span class="font-semibold px-3 py-1 rounded-full ${badgeClass}">${item.category}</span>
+                        <span class="text-slate-500 dark:text-slate-400">${item.date}</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">${item.title}</h3>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed flex-grow">${item.description}</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <a class="inline-flex items-center gap-2 text-primary font-bold hover:underline" href="${item.link}">
+                            <span>Read More</span>
+                            <span class="material-symbols-outlined text-xl">arrow_forward</span>
+                        </a>
+                        ${pdfHtml}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function applyFilters() {
+            const keyword = document.getElementById('searchInput').value.toLowerCase();
+
+            // Get checked categories
+            const checkedBoxes = document.querySelectorAll('input[name="category"]:checked');
+            const categories = Array.from(checkedBoxes).map(cb => cb.value);
+
+            const startDate = document.getElementById('startDate').value;
+            const endDate = document.getElementById('endDate').value;
+
+            filteredNews = allNews.filter(item => {
+                // Keyword Filter
+                const matchesKeyword = item.title.toLowerCase().includes(keyword) || item.description.toLowerCase().includes(keyword);
+
+                // Category Filter
+                const matchesCategory = categories.length === 0 || categories.includes(item.category);
+
+                // Date Filter
+                let matchesDate = true;
+                if (startDate) {
+                    matchesDate = matchesDate && (new Date(item.date) >= new Date(startDate));
+                }
+                if (endDate) {
+                    matchesDate = matchesDate && (new Date(item.date) <= new Date(endDate));
+                }
+
+                return matchesKeyword && matchesCategory && matchesDate;
+            });
+
+            renderNews(filteredNews);
+        }
+
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            document.querySelectorAll('input[name="category"]').forEach(cb => cb.checked = false);
+            document.getElementById('startDate').value = '';
+            document.getElementById('endDate').value = '';
+
+            filteredNews = [...allNews];
+            renderNews(filteredNews);
+        }
+    </script>
+</body>
+
+</html>

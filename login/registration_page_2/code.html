@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Karnataka Revenue Department - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#005A9C",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "accent-yellow": "#FFCD00",
+            "accent-red": "#CE1126",
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-20 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-7xl flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 px-4 py-3">
+<div class="flex items-center gap-4 text-gray-800 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary text-3xl">account_balance</span>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Karnataka Revenue Department</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-200 dark:hover:bg-gray-700">
+<span class="truncate">Kannada</span>
+</button>
+</header>
+<main class="flex flex-1 items-center justify-center py-10">
+<div class="w-full max-w-5xl rounded-xl bg-white dark:bg-gray-900 shadow-lg flex flex-col lg:flex-row overflow-hidden">
+<div class="w-full lg:w-5/12 relative bg-primary p-8 md:p-12 text-white flex flex-col justify-between">
+<div>
+<div class="mb-6">
+<span class="material-symbols-outlined text-5xl text-white/80">account_balance</span>
+</div>
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight">Welcome to the Karnataka Revenue Department Portal</h1>
+<p class="text-white/80 text-base font-normal leading-normal pt-2">Transparent, efficient, and accessible services for every citizen.</p>
+</div>
+<div class="mt-8 text-sm text-white/70">
+                  © 2024 Government of Karnataka. All rights reserved.
+                </div>
+</div>
+<div class="w-full lg:w-7/12 p-8 md:p-12 flex flex-col justify-center">
+<div class="flex w-full mb-6">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-gray-700 has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-primary text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">
+<span class="truncate">Citizen Login</span>
+<input checked="" class="invisible w-0" name="login-type" type="radio" value="Citizen Login"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-gray-700 has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-primary text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">
+<span class="truncate">Staff Login</span>
+<input class="invisible w-0" name="login-type" type="radio" value="Staff Login"/>
+</label>
+</div>
+</div>
+<h2 class="text-2xl font-bold text-gray-800 dark:text-white mb-1">Sign in to your Account</h2>
+<p class="text-gray-500 dark:text-gray-400 mb-6">Enter your details below to access the portal.</p>
+<form class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="email">Mobile Number / Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">person</span>
+<input class="w-full h-11 rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-800 dark:text-white pl-10 focus:border-primary focus:ring-primary/50" id="email" placeholder="Enter your mobile number or email" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="password">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">lock</span>
+<input class="w-full h-11 rounded-md border-gray-300 dark:border-gray-600 dark:bg-gray-800 dark:text-white pl-10 focus:border-primary focus:ring-primary/50" id="password" placeholder="Enter your password" type="password"/>
+</div>
+</div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary/50" id="remember" type="checkbox"/>
+<label class="text-gray-600 dark:text-gray-400" for="remember">Remember me</label>
+</div>
+<a class="font-medium text-primary hover:underline" href="#">Forgot Password?</a>
+</div>
+<button class="flex w-full items-center justify-center rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold hover:bg-primary/90 transition-colors" type="submit">Login</button>
+</form>
+<div class="relative flex items-center py-5">
+<div class="flex-grow border-t border-gray-300 dark:border-gray-600"></div>
+<span class="flex-shrink mx-4 text-sm text-gray-500 dark:text-gray-400">OR</span>
+<div class="flex-grow border-t border-gray-300 dark:border-gray-600"></div>
+</div>
+<button class="flex w-full items-center justify-center gap-3 rounded-lg h-11 px-6 border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 text-sm font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-lg text-gray-600 dark:text-gray-300">fingerprint</span>
+<span>Login with Aadhaar OTP</span>
+</button>
+<p class="mt-6 text-center text-sm text-gray-600 dark:text-gray-400">Don't have an account? <a class="font-medium text-primary hover:underline" href="#">Register here</a></p>
+</div>
+</div>
+</main>
+<footer class="text-center py-4 text-sm text-gray-500 dark:text-gray-400 border-t border-gray-200 dark:border-gray-700 mt-auto">
+<a class="hover:underline mx-2" href="#">Help</a>
+<span class="text-gray-300 dark:text-gray-600">|</span>
+<a class="hover:underline mx-2" href="#">Privacy Policy</a>
+<span class="text-gray-300 dark:text-gray-600">|</span>
+<a class="hover:underline mx-2" href="#">Terms of Service</a>
+</footer>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

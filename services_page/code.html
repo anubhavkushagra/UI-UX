@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Karnataka Revenue Department - Services</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#005A9C",
+            "accent": "#FFC107",
+            "background-light": "#FFFFFF",
+            "background-dark": "#101922",
+            "card-light": "#F5F5F5",
+            "card-dark": "#192734",
+            "text-light": "#333333",
+            "text-dark": "#E0E0E0",
+            "text-muted-light": "#617589",
+            "text-muted-dark": "#98A6B3"
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+        <div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+          <header
+            class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 px-4 md:px-10 py-4">
+            <div class="flex items-center gap-4">
+              <div class="h-10 w-10">
+                <img class="h-full w-full object-contain" src="../assets/images/logo.png"
+                  alt="Karnataka Revenue Department Logo" />
+              </div>
+              <h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                Karnataka Revenue Department</h2>
+            </div>
+            <div class="hidden md:flex flex-1 justify-end gap-8">
+              <div class="flex items-center gap-9">
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-accent"
+                  href="../homepage/code.html">Home</a>
+                <a class="text-primary dark:text-accent text-sm font-bold leading-normal" href="#">Services</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-accent"
+                  href="../about_us_page/code.html">About</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-accent"
+                  href="../contact_us_page/code.html">Contact</a>
+              </div>
+              <button id="langToggleBtn" onclick="toggleLanguage()"
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+                <span class="truncate" id="langBtnText">ಕನ್ನಡ</span>
+              </button>
+            </div>
+            <button class="md:hidden text-text-light dark:text-text-dark">
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </header>
+
+          <main class="flex-grow p-4 md:p-6 lg:p-10 space-y-8">
+            <div class="flex flex-wrap justify-between gap-3 p-4">
+              <div class="flex min-w-72 flex-col gap-3">
+                <p id="heroTitle"
+                  class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em]">
+                  Explore Our Digital Services</p>
+                <p id="heroDesc"
+                  class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-normal">Find and
+                  access all government services provided by the Revenue Department.</p>
+              </div>
+              <div class="w-full md:w-auto mt-4 md:mt-0">
+                <img src="../assets/images/vidhana_soudha.png" alt="Vidhana Soudha"
+                  class="rounded-xl shadow-lg h-32 md:h-48 object-cover w-full md:w-96">
+              </div>
+            </div>
+            <div class="px-4 py-3">
+              <label class="flex flex-col min-w-40 h-14 w-full">
+                <div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+                  <div
+                    class="text-text-muted-light dark:text-text-muted-dark flex bg-card-light dark:bg-card-dark items-center justify-center pl-4 rounded-l-xl border-y border-l border-gray-200 dark:border-gray-700">
+                    <span class="material-symbols-outlined">search</span>
+                  </div>
+                  <input id="serviceSearch"
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border-y border-r border-gray-200 dark:border-gray-700 bg-card-light dark:bg-card-dark h-full placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-4 pl-2 text-base font-normal leading-normal"
+                    placeholder="Search for a service (e.g., Land Records)" value="" />
+                </div>
+              </label>
+            </div>
+            <!-- Categories (Static for now) -->
+            <div class="flex gap-3 p-3 flex-wrap pr-4">
+              <div
+                class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary text-white pl-4 pr-4">
+                <p class="text-sm font-medium leading-normal">All</p>
+              </div>
+              <div
+                class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark hover:bg-gray-200 dark:hover:bg-gray-700 pl-4 pr-4 transition-colors">
+                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Land Related Services
+                </p>
+              </div>
+              <!-- ... other categories ... -->
+            </div>
+
+            <!-- Services Grid -->
+            <div id="servicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 p-4">
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">View
+                    Land Records - RTC</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Access and download your official Record of Rights, Tenancy and Crops.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">Property
+                    Registration</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Register a new property or transfer ownership through our secure portal.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">Pay
+                    Property Tax</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Calculate and pay your property taxes online with ease.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">Apply
+                    for Caste Certificate</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Submit an online application for caste certificates.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">Income
+                    Certificate Application</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Apply for income certificates for various government schemes.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">Mutation
+                    Register</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Check the status of your property mutation and land records update.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">Survey
+                    Settlement</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Access land survey records and settlement details for your property.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+              <div
+                class="service-card flex flex-col gap-4 p-6 rounded-xl bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
+                <div>
+                  <p class="service-title text-text-light dark:text-text-dark text-lg font-bold leading-normal">
+                    Agricultural Land Conversion</p>
+                  <p
+                    class="service-desc text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal mt-2">
+                    Apply for conversion of agricultural land for non-agricultural purposes.</p>
+                </div>
+                <a class="mt-auto text-primary dark:text-accent text-sm font-bold leading-normal hover:underline"
+                  href="#">Access Service</a>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex items-center justify-center p-4">
+              <nav class="flex items-center gap-2" id="paginationControls">
+                <!-- Pagination buttons generated by JS -->
+              </nav>
+            </div>
+          </main>
+          <footer class="mt-12 border-t border-gray-200 dark:border-gray-700 p-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+              <p class="text-sm text-text-muted-light dark:text-text-muted-dark">© 2024 Karnataka Revenue Department.
+                All Rights Reserved.</p>
+              <div class="flex gap-6">
+                <a class="text-sm text-text-light dark:text-text-dark hover:text-primary dark:hover:text-accent"
+                  href="#">Help &amp; FAQ</a>
+                <a class="text-sm text-text-light dark:text-text-dark hover:text-primary dark:hover:text-accent"
+                  href="#">Privacy Policy</a>
+                <a class="text-sm text-text-light dark:text-text-dark hover:text-primary dark:hover:text-accent"
+                  href="#">Terms of Use</a>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('serviceSearch');
+      const servicesGrid = document.getElementById('servicesGrid');
+      const serviceCards = Array.from(document.querySelectorAll('.service-card'));
+      const paginationControls = document.getElementById('paginationControls');
+
+      let currentPage = 1;
+      const itemsPerPage = 4; // Show 4 items per page for demo
+      let filteredCards = [...serviceCards];
+
+      function renderServices() {
+        // Hide all first
+        serviceCards.forEach(card => card.style.display = 'none');
+
+        // Calculate pagination logic
+        const totalPages = Math.ceil(filteredCards.length / itemsPerPage);
+        if (currentPage > totalPages) currentPage = 1;
+
+        const startIndex = (currentPage - 1) * itemsPerPage;
+        const endIndex = startIndex + itemsPerPage;
+        const visibleCards = filteredCards.slice(startIndex, endIndex);
+
+        // Show visible cards
+        visibleCards.forEach(card => card.style.display = 'flex');
+
+        renderPagination(totalPages);
+      }
+
+      function renderPagination(totalPages) {
+        paginationControls.innerHTML = '';
+
+        const createButton = (text, onClick, isActive = false, isDisabled = false) => {
+          const btn = document.createElement('button');
+          btn.className = `flex h-10 w-10 items-center justify-center rounded-lg transition-colors \${isActive ? 'bg-primary text-white font-bold' : 'bg-card-light dark:bg-card-dark hover:bg-gray-200 dark:hover:bg-gray-700 text-text-muted-light dark:text-text-muted-dark hover:text-text-light dark:hover:text-text-dark text-sm font-medium'}`;
+          btn.innerHTML = text;
+          btn.disabled = isDisabled;
+          if (!isDisabled) btn.onclick = onClick;
+          if (isDisabled) btn.classList.add('opacity-50', 'cursor-not-allowed');
+          return btn;
+        };
+
+        // Prev Button
+        const prevBtn = createButton('<span class="material-symbols-outlined text-lg">chevron_left</span>', () => {
+          if (currentPage > 1) {
+            currentPage--;
+            renderServices();
+          }
+        }, false, currentPage === 1);
+        paginationControls.appendChild(prevBtn);
+
+        // Page Numbers
+        for (let i = 1; i <= totalPages; i++) {
+          const pageBtn = createButton(i, () => {
+            currentPage = i;
+            renderServices();
+          }, i === currentPage);
+          paginationControls.appendChild(pageBtn);
+        }
+
+        // Next Button
+        const nextBtn = createButton('<span class="material-symbols-outlined text-lg">chevron_right</span>', () => {
+          if (currentPage < totalPages) {
+            currentPage++;
+            renderServices();
+          }
+        }, false, currentPage === totalPages || totalPages === 0);
+        paginationControls.appendChild(nextBtn);
+      }
+
+      // Search Listener
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase();
+        filteredCards = serviceCards.filter(card => {
+          const title = card.querySelector('.service-title').textContent.toLowerCase();
+          const desc = card.querySelector('.service-desc').textContent.toLowerCase();
+          return title.includes(query) || desc.includes(query);
+        });
+        currentPage = 1; // Reset to page 1 on search
+        renderServices();
+      });
+
+      // Initial Render
+      renderServices();
+    });
+
+    // Language Toggle logic
+    let currentLang = 'en';
+    const translations = {
+      en: {
+        btn: 'ಕನ್ನಡ',
+        heroTitle: 'Explore Our Digital Services',
+        heroDesc: 'Find and access all government services provided by the Revenue Department.'
+      },
+      kn: {
+        btn: 'English',
+        heroTitle: 'ನಮ್ಮ ಡಿಜಿಟಲ್ ಸೇವೆಗಳನ್ನು ಅನ್ವೇಷಿಸಿ',
+        heroDesc: 'ಕಂದಾಯ ಇಲಾಖೆಯ ಎಲ್ಲಾ ಸರ್ಕಾರಿ ಸೇವೆಗಳನ್ನು ಹುಡುಕಿ ಮತ್ತು ಪಡೆಯಿರಿ.'
+      }
+    };
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'kn' : 'en';
+      const t = translations[currentLang];
+
+      const btnText = document.getElementById('langBtnText');
+      if (btnText) btnText.textContent = t.btn;
+
+      const heroTitle = document.getElementById('heroTitle');
+      if (heroTitle) heroTitle.textContent = t.heroTitle;
+
+      const heroDesc = document.getElementById('heroDesc');
+      if (heroDesc) heroDesc.textContent = t.heroDesc;
+    }
+  </script>
+</body>
+
+</html>
